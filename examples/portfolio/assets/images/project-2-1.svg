@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#f0f4f8"/>
+  <!-- Phone frame -->
+  <rect x="600" y="60" width="400" height="780" rx="40" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="620" y="100" width="360" height="640" rx="4" fill="#fafafa"/>
+  <!-- Status bar -->
+  <rect x="640" y="115" width="50" height="8" rx="4" fill="#d4d4d4"/>
+  <rect x="910" y="115" width="50" height="8" rx="4" fill="#d4d4d4"/>
+  <!-- Header -->
+  <rect x="640" y="150" width="180" height="20" rx="4" fill="#171717"/>
+  <rect x="640" y="182" width="120" height="12" rx="3" fill="#a3a3a3"/>
+  <!-- Habit cards -->
+  <rect x="640" y="220" width="320" height="72" rx="8" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <circle cx="680" cy="256" r="18" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  <rect x="712" y="244" width="140" height="12" rx="3" fill="#333"/>
+  <rect x="712" y="264" width="90" height="8" rx="3" fill="#bbb"/>
+  <rect x="640" y="304" width="320" height="72" rx="8" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <circle cx="680" cy="340" r="18" fill="#fff3e0" stroke="#ff9800" stroke-width="2"/>
+  <rect x="712" y="328" width="160" height="12" rx="3" fill="#333"/>
+  <rect x="712" y="348" width="100" height="8" rx="3" fill="#bbb"/>
+  <rect x="640" y="388" width="320" height="72" rx="8" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <circle cx="680" cy="424" r="18" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  <rect x="712" y="412" width="120" height="12" rx="3" fill="#333"/>
+  <rect x="712" y="432" width="80" height="8" rx="3" fill="#bbb"/>
+  <!-- Streak graph -->
+  <rect x="640" y="490" width="320" height="120" rx="8" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <rect x="660" y="510" width="100" height="10" rx="3" fill="#333"/>
+  <line x1="660" y1="580" x2="940" y2="580" stroke="#e5e5e5" stroke-width="1"/>
+  <polyline points="680,570 720,555 760,560 800,540 840,530 880,535 920,520" fill="none" stroke="#4caf50" stroke-width="2" stroke-linecap="round"/>
+  <!-- Home indicator -->
+  <rect x="740" y="760" width="120" height="5" rx="3" fill="#d4d4d4"/>
+  <!-- Label -->
+  <text x="800" y="870" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" fill="#a3a3a3">Momentum — Habit Tracker (Home Screen)</text>
+</svg>

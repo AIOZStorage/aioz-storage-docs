@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-20) var(--space-6);
+      text-align: center;
+    }
+    .error-page__code {
+      font-size: clamp(80px, 18vw, 160px);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--color-border);
+      margin-bottom: var(--space-6);
+      user-select: none;
+    }
+    .error-page__title {
+      font-size: clamp(22px, 3.5vw, 32px);
+      font-weight: 700;
+      color: var(--color-text-primary);
+      margin-bottom: var(--space-4);
+    }
+    .error-page__desc {
+      font-size: 16px;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      margin-bottom: var(--space-8);
+      max-width: 400px;
+    }
+    .error-page__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--color-accent);
+      text-decoration: none;
+      transition: color 200ms;
+    }
+    .error-page__link:hover { color: var(--color-link-hover); }
+  </style>
+</head>
+<body>
+  <main class="error-page" aria-labelledby="error-title">
+    <div class="error-page__code" aria-hidden="true">404</div>
+    <h1 class="error-page__title" id="error-title">Page Not Found</h1>
+    <p class="error-page__desc">The page you're looking for doesn't exist or has been moved.</p>
+    <a href="./index.html" class="error-page__link">← Back to Documentation</a>
+  </main>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('docs-theme');
+      if (saved) {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</body>
+</html>

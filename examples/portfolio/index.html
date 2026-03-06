@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO — overwritten by main.js from CONFIG -->
+  <title>Alex Morgan — Full-Stack Developer</title>
+  <meta name="description" content="">
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="">
+  <meta property="og:description" content="">
+  <meta property="og:image"       content="">
+  <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:title"      content="">
+  <meta name="twitter:description"content="">
+
+  <!-- Favicon — inline SVG, no external file -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23171717'/><text x='50%25' y='65%25' font-size='18' font-family='-apple-system,sans-serif' font-weight='700' fill='white' text-anchor='middle'>A</text></svg>">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════
+       HEADER — fixed nav bar
+       Edit: CONFIG.personal, CONFIG.theme
+       ═══════════════════════════════ -->
+  <header id="site-header" class="header" role="banner"></header>
+
+  <!-- Mobile menu overlay -->
+  <div id="mobileMenu" class="mobile-menu" role="dialog" aria-label="Mobile navigation"></div>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════
+         HERO — large stacked name typography
+         Edit: CONFIG.personal
+         ═══════════════════════════════ -->
+    <section id="hero" class="hero" aria-labelledby="hero-name"></section>
+
+    <!-- ═══════════════════════════════
+         ABOUT — bio, focus areas, CTAs
+         Toggle: CONFIG.sections.showAbout
+         Edit:   CONFIG.about
+         ═══════════════════════════════ -->
+    <section id="about" class="section" aria-labelledby="about-title"></section>
+
+    <!-- ═══════════════════════════════
+         EXPERIENCE — career history cards
+         Toggle: CONFIG.sections.showExperience
+         Edit:   CONFIG.experience
+         ═══════════════════════════════ -->
+    <section id="experience" class="section" aria-labelledby="experience-title"></section>
+
+    <!-- ═══════════════════════════════
+         PROJECTS — portfolio with image carousels
+         Toggle: CONFIG.sections.showProjects
+         Edit:   CONFIG.projects
+         ═══════════════════════════════ -->
+    <section id="projects" class="section" aria-labelledby="projects-title"></section>
+
+  </main>
+
+  <!-- ═══════════════════════════════
+       FOOTER / CONTACT — CTA, email, socials
+       Edit: CONFIG.footer, CONFIG.social
+       ═══════════════════════════════ -->
+  <footer id="contact" class="footer" role="contentinfo"></footer>
+
+  <script src="./assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#f0f4f8"/>
+  <!-- Phone frame -->
+  <rect x="600" y="60" width="400" height="780" rx="40" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="620" y="100" width="360" height="640" rx="4" fill="#fafafa"/>
+  <!-- Status bar -->
+  <rect x="640" y="115" width="50" height="8" rx="4" fill="#d4d4d4"/>
+  <rect x="910" y="115" width="50" height="8" rx="4" fill="#d4d4d4"/>
+  <!-- Header -->
+  <rect x="640" y="150" width="140" height="20" rx="4" fill="#171717"/>
+  <rect x="640" y="182" width="100" height="12" rx="3" fill="#a3a3a3"/>
+  <!-- Settings list -->
+  <rect x="640" y="220" width="320" height="52" rx="0" fill="#ffffff" stroke="#e5e5e5" stroke-width="0 0 1 0"/>
+  <rect x="660" y="240" width="120" height="12" rx="3" fill="#333"/>
+  <rect x="910" y="237" width="44" height="22" rx="11" fill="#4caf50"/>
+  <circle cx="943" cy="248" r="9" fill="#ffffff"/>
+  <line x1="640" y1="272" x2="960" y2="272" stroke="#f0f0f0" stroke-width="1"/>
+
+  <rect x="640" y="272" width="320" height="52" rx="0" fill="#ffffff"/>
+  <rect x="660" y="292" width="140" height="12" rx="3" fill="#333"/>
+  <rect x="910" y="289" width="44" height="22" rx="11" fill="#e0e0e0"/>
+  <circle cx="921" cy="300" r="9" fill="#ffffff"/>
+  <line x1="640" y1="324" x2="960" y2="324" stroke="#f0f0f0" stroke-width="1"/>
+
+  <rect x="640" y="324" width="320" height="52" rx="0" fill="#ffffff"/>
+  <rect x="660" y="344" width="100" height="12" rx="3" fill="#333"/>
+  <rect x="910" y="341" width="44" height="22" rx="11" fill="#4caf50"/>
+  <circle cx="943" cy="352" r="9" fill="#ffffff"/>
+  <line x1="640" y1="376" x2="960" y2="376" stroke="#f0f0f0" stroke-width="1"/>
+
+  <rect x="640" y="376" width="320" height="52" rx="0" fill="#ffffff"/>
+  <rect x="660" y="396" width="160" height="12" rx="3" fill="#333"/>
+  <rect x="910" y="393" width="44" height="22" rx="11" fill="#e0e0e0"/>
+  <circle cx="921" cy="404" r="9" fill="#ffffff"/>
+  <line x1="640" y1="428" x2="960" y2="428" stroke="#f0f0f0" stroke-width="1"/>
+
+  <!-- Section: Appearance -->
+  <rect x="660" y="460" width="80" height="10" rx="3" fill="#a3a3a3"/>
+  <rect x="640" y="490" width="320" height="52" rx="0" fill="#ffffff"/>
+  <rect x="660" y="510" width="100" height="12" rx="3" fill="#333"/>
+  <!-- Theme selector pills -->
+  <rect x="840" y="505" width="56" height="26" rx="13" fill="#171717"/>
+  <text x="868" y="522" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#fff">Light</text>
+  <rect x="902" y="505" width="52" height="26" rx="13" fill="#f0f0f0"/>
+  <text x="928" y="522" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" fill="#666">Dark</text>
+
+  <!-- Home indicator -->
+  <rect x="740" y="760" width="120" height="5" rx="3" fill="#d4d4d4"/>
+  <!-- Label -->
+  <text x="800" y="870" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" fill="#a3a3a3">Momentum — Habit Tracker (Settings)</text>
+</svg>

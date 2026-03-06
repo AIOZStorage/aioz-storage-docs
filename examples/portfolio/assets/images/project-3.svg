@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#f5f5f5"/>
+  <rect x="80" y="80" width="1440" height="740" rx="12" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+  <!-- Browser chrome -->
+  <circle cx="120" cy="120" r="6" fill="#e5e5e5"/>
+  <circle cx="142" cy="120" r="6" fill="#e5e5e5"/>
+  <circle cx="164" cy="120" r="6" fill="#e5e5e5"/>
+  <rect x="300" y="112" width="300" height="16" rx="8" fill="#f0f0f0"/>
+  <!-- Sidebar -->
+  <rect x="80" y="150" width="240" height="670" fill="#fafafa"/>
+  <line x1="320" y1="150" x2="320" y2="820" stroke="#e5e5e5" stroke-width="1"/>
+  <!-- Sidebar items -->
+  <rect x="108" y="180" width="120" height="14" rx="3" fill="#171717"/>
+  <rect x="108" y="220" width="180" height="10" rx="3" fill="#d4d4d4"/>
+  <rect x="108" y="244" width="160" height="10" rx="3" fill="#d4d4d4"/>
+  <rect x="108" y="268" width="140" height="10" rx="3" fill="#d4d4d4"/>
+  <rect x="96" y="244" width="4" height="10" rx="2" fill="#171717"/>
+  <rect x="108" y="310" width="100" height="8" rx="3" fill="#a3a3a3"/>
+  <rect x="108" y="332" width="180" height="10" rx="3" fill="#d4d4d4"/>
+  <rect x="108" y="356" width="150" height="10" rx="3" fill="#d4d4d4"/>
+  <!-- Main content -->
+  <rect x="360" y="180" width="300" height="24" rx="4" fill="#171717"/>
+  <rect x="360" y="220" width="200" height="12" rx="3" fill="#a3a3a3"/>
+  <!-- Chat messages -->
+  <rect x="360" y="270" width="500" height="60" rx="8" fill="#f5f5f5"/>
+  <circle cx="388" cy="300" r="16" fill="#e0e7ff"/>
+  <rect x="416" y="286" width="100" height="10" rx="3" fill="#333"/>
+  <rect x="416" y="304" width="340" height="8" rx="3" fill="#999"/>
+  <rect x="360" y="345" width="500" height="60" rx="8" fill="#f5f5f5"/>
+  <circle cx="388" cy="375" r="16" fill="#dcfce7"/>
+  <rect x="416" y="361" width="80" height="10" rx="3" fill="#333"/>
+  <rect x="416" y="379" width="280" height="8" rx="3" fill="#999"/>
+  <rect x="360" y="420" width="500" height="60" rx="8" fill="#f5f5f5"/>
+  <circle cx="388" cy="450" r="16" fill="#fef3c7"/>
+  <rect x="416" y="436" width="120" height="10" rx="3" fill="#333"/>
+  <rect x="416" y="454" width="320" height="8" rx="3" fill="#999"/>
+  <!-- Task cards on right -->
+  <rect x="920" y="180" width="560" height="24" rx="4" fill="#171717"/>
+  <rect x="920" y="220" width="260" height="100" rx="8" fill="#fafafa" stroke="#e5e5e5" stroke-width="1"/>
+  <rect x="940" y="240" width="160" height="10" rx="3" fill="#333"/>
+  <rect x="940" y="260" width="200" height="8" rx="3" fill="#bbb"/>
+  <rect x="940" y="286" width="60" height="18" rx="4" fill="#e0e7ff"/>
+  <rect x="1200" y="220" width="260" height="100" rx="8" fill="#fafafa" stroke="#e5e5e5" stroke-width="1"/>
+  <rect x="1220" y="240" width="140" height="10" rx="3" fill="#333"/>
+  <rect x="1220" y="260" width="180" height="8" rx="3" fill="#bbb"/>
+  <rect x="1220" y="286" width="60" height="18" rx="4" fill="#dcfce7"/>
+  <!-- Compose bar -->
+  <rect x="360" y="720" width="560" height="44" rx="22" fill="#fafafa" stroke="#e5e5e5" stroke-width="1"/>
+  <rect x="388" y="737" width="140" height="10" rx="3" fill="#d4d4d4"/>
+  <!-- Label -->
+  <text x="800" y="860" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="14" fill="#a3a3a3">Terrace — Collaborative Workspace</text>
+</svg>

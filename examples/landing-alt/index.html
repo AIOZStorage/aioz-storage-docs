@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO / OG — values injected by main.js from CONFIG.meta -->
+  <title>Launchpad — Financial infrastructure to grow your revenue</title>
+  <meta name="description" content="">
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="">
+  <meta property="og:description" content="">
+  <meta property="og:image"       content="">
+  <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:title"      content="">
+  <meta name="twitter:description"content="">
+
+  <!-- Favicon — inline SVG data URL, no external file needed -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23635bff'/><text x='50%25' y='62%25' font-size='18' font-family='system-ui' font-weight='700' fill='white' text-anchor='middle'>L</text></svg>">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════
+       NAV — brand, links, CTA, theme toggle
+       ═══════════════════════════════ -->
+  <header id="site-nav" class="nav" role="banner"></header>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════
+         HERO — badge, headline (*italic* syntax), sub, CTAs
+         ═══════════════════════════════ -->
+    <section id="hero" class="hero" aria-labelledby="hero-h1"></section>
+
+    <!-- ═══════════════════════════════
+         STATS BAR — key metrics
+         Toggle: CONFIG.sections.stats
+         ═══════════════════════════════ -->
+    <div id="stats" class="stats"></div>
+
+    <!-- ═══════════════════════════════
+         PROBLEM → SOLUTION
+         Toggle: CONFIG.sections.problemSolution
+         ═══════════════════════════════ -->
+    <section id="problem-solution" class="section" aria-label="Problem and solution"></section>
+
+    <!-- ═══════════════════════════════
+         FEATURES — Bento grid layout
+         Toggle: CONFIG.sections.features
+         ═══════════════════════════════ -->
+    <section id="features" class="section section--surface" aria-labelledby="features-h2"></section>
+
+    <!-- ═══════════════════════════════
+         USE CASES
+         Toggle: CONFIG.sections.useCases
+         ═══════════════════════════════ -->
+    <section id="use-cases" class="section" aria-labelledby="usecases-h2"></section>
+
+    <!-- ═══════════════════════════════
+         LOGOS STRIP — trusted brands marquee
+         Toggle: CONFIG.sections.logos
+         ═══════════════════════════════ -->
+    <div id="logos" class="logos section--surface"></div>
+
+    <!-- ═══════════════════════════════
+         TESTIMONIALS — social proof
+         Toggle: CONFIG.sections.testimonials
+         ═══════════════════════════════ -->
+    <section id="testimonials" class="section" aria-labelledby="testimonials-h2"></section>
+
+    <!-- ═══════════════════════════════
+         PRICING — plans with "Most Popular" highlight
+         Toggle: CONFIG.sections.pricing
+         ═══════════════════════════════ -->
+    <section id="pricing" class="section section--surface" aria-labelledby="pricing-h2"></section>
+
+    <!-- ═══════════════════════════════
+         FAQ — accessible accordion
+         Toggle: CONFIG.sections.faq
+         ═══════════════════════════════ -->
+    <section id="faq" class="section" aria-labelledby="faq-h2"></section>
+
+    <!-- ═══════════════════════════════
+         FINAL CTA + LEAD CAPTURE FORM
+         Edit CONFIG.cta.form.mode:
+           "redirect" | "mailto" | "webhook"
+         ═══════════════════════════════ -->
+    <section id="get-started" class="cta-section" aria-labelledby="cta-h2"></section>
+
+  </main>
+
+  <!-- ═══════════════════════════════
+       FOOTER — brand, column links, socials
+       ═══════════════════════════════ -->
+  <footer id="site-footer" class="footer" role="contentinfo"></footer>
+
+  <script src="./assets/main.js"></script>
+</body>
+</html>

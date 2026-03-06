@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Project Docs</title>
+    <meta name="description" content="Documentation for My Project" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="" />
+    <meta property="og:description" content="" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+
+    <!-- Prism.js — Syntax Highlighting (CDN) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Skip link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ═══════════════════════════════
+       HEADER
+       ═══════════════════════════════ -->
+    <header id="siteHeader" class="header" role="banner"></header>
+
+    <!-- ═══════════════════════════════
+       LAYOUT: Sidebar + Content + TOC
+       ═══════════════════════════════ -->
+    <div class="layout">
+      <!-- Sidebar overlay (mobile) -->
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <!-- Left Sidebar -->
+      <aside
+        class="layout__sidebar"
+        id="sidebar"
+        role="navigation"
+        aria-label="Documentation navigation"
+      >
+        <nav id="sidebarNav"></nav>
+      </aside>
+
+      <!-- Main content area -->
+      <div class="layout__main">
+        <main id="main-content" class="layout__content">
+          <div id="contentArea">
+            <!-- Loading skeleton -->
+            <div class="content-loading">
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-text"></div>
+              <div class="skeleton skeleton-text"></div>
+              <div class="skeleton skeleton-text-short"></div>
+            </div>
+          </div>
+        </main>
+
+        <!-- Footer -->
+        <footer id="siteFooter" class="footer" role="contentinfo"></footer>
+      </div>
+
+      <!-- Right Table of Contents -->
+      <aside
+        class="layout__toc"
+        id="tocArea"
+        aria-label="Table of contents"
+      ></aside>
+    </div>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <!-- ═══════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════ -->
+
+    <!-- Marked.js — Markdown Parser (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@9.1.6/marked.min.js"></script>
+
+    <!-- Prism.js — Syntax Highlighting (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-typescript.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-jsx.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-tsx.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-json.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-css.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-yaml.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-sql.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-markdown.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-diff.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-go.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-rust.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-java.min.js"></script>
+
+    <!-- App scripts (order matters) -->
+    <script src="./assets/js/config.js"></script>
+    <script src="./assets/js/markdown.js"></script>
+    <script src="./assets/js/router.js"></script>
+    <script src="./assets/js/search.js"></script>
+    <script src="./assets/js/toc.js"></script>
+    <script src="./assets/js/app.js"></script>
+  </body>
+</html>

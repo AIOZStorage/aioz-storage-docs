@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found</title>
+  <meta name="robots" content="noindex,nofollow">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23635bff'/><text x='50%25' y='62%25' font-size='18' font-family='system-ui' font-weight='700' fill='white' text-anchor='middle'>L</text></svg>">
+  <link rel="stylesheet" href="./assets/style.css">
+
+  <style>
+    /* ── 404-specific styles ──────────────────────────────── */
+    .error-nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--nav-height);
+      display: flex;
+      align-items: center;
+      background: rgba(255,255,255,0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--color-border);
+      z-index: 100;
+    }
+    [data-theme="dark"] .error-nav {
+      background: rgba(10,37,64,0.88);
+    }
+    .error-nav__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+    .error-nav__logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      color: var(--color-text);
+    }
+    .error-nav__logo span { color: var(--color-primary); }
+
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: calc(var(--nav-height) + 48px) 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Decorative gradient blobs */
+    .error-page::before {
+      content: '';
+      position: absolute;
+      top: 10%; left: 50%;
+      transform: translateX(-50%);
+      width: 700px; height: 500px;
+      background: radial-gradient(ellipse, rgba(99,91,255,.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .error-page__content {
+      position: relative;
+      z-index: 1;
+      max-width: 580px;
+    }
+
+    .error-page__code {
+      font-size: clamp(100px, 22vw, 180px);
+      font-weight: 800;
+      letter-spacing: -.06em;
+      line-height: 1;
+      /* Gradient text */
+      background: linear-gradient(135deg, var(--color-gradient-start), var(--color-gradient-end));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: var(--space-md);
+      user-select: none;
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-10px); }
+    }
+
+    .error-page__title {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 700;
+      letter-spacing: -.03em;
+      margin-bottom: var(--space-sm);
+      color: var(--color-text);
+    }
+
+    .error-page__desc {
+      font-size: 18px;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+      margin-bottom: var(--space-lg);
+    }
+
+    .error-page__actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Decorative CSS grid lines (match hero style) */
+    .error-page__grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(99,91,255,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,91,255,.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse 70% 70% at 50% 40%, black 30%, transparent 100%);
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="error-nav">
+    <div class="container">
+      <div class="error-nav__inner">
+        <a href="./index.html" class="error-nav__logo" id="errorNavLogo">
+          Launchpad<span>.</span>
+        </a>
+        <a href="./index.html" class="btn btn--primary btn--sm">Back to home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="error-page" aria-labelledby="error-title">
+    <div class="error-page__grid" aria-hidden="true"></div>
+    <div class="error-page__content">
+      <div class="error-page__code" aria-hidden="true">404</div>
+      <h1 class="error-page__title" id="error-title">Page not found</h1>
+      <p class="error-page__desc">
+        The page you're looking for doesn't exist or has been moved.<br>
+        Let's get you back on track.
+      </p>
+      <div class="error-page__actions">
+        <a href="./index.html" class="btn btn--primary btn--lg">Go to homepage</a>
+        <button onclick="history.back()" class="btn btn--secondary btn--lg">Go back</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    /* Sync theme and brand name from CONFIG if available, otherwise use system preference */
+    (function () {
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", prefersDark ? "dark" : "light");
+    })();
+  </script>
+  <!-- Optionally load main.js so CONFIG.brand syncs to the nav logo -->
+  <script src="./assets/main.js"></script>
+  <script>
+    if (typeof CONFIG !== "undefined" && CONFIG.brand) {
+      const logo = document.getElementById("errorNavLogo");
+      if (logo) logo.innerHTML = CONFIG.brand.name + '<span>' + CONFIG.brand.dot + '</span>';
+    }
+  </script>
+</body>
+</html>

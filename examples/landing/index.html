@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO / OG — injected by main.js from CONFIG.meta -->
+  <title>Launchpad — The complete solution for your business</title>
+  <meta name="description" content="">
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="">
+  <meta property="og:description" content="">
+  <meta property="og:image"       content="">
+  <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:title"      content="">
+  <meta name="twitter:description"content="">
+
+  <!-- Favicon — inline SVG data URL, no external file needed -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231d9bf0'/><text x='50%25' y='63%25' font-size='17' font-family='-apple-system,sans-serif' font-weight='700' fill='white' text-anchor='middle'>L</text></svg>">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════
+       NAV — brand, links, CTA, theme toggle
+       Edit: CONFIG.brand, CONFIG.nav
+       ═══════════════════════════════ -->
+  <header id="site-nav" class="nav" role="banner"></header>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════
+         HERO — eyebrow, title, sub, CTAs, note
+         Edit: CONFIG.hero
+         ═══════════════════════════════ -->
+    <section id="hero" class="hero" aria-labelledby="hero-title"></section>
+
+    <!-- ═══════════════════════════════
+         HIGHLIGHTS — key metrics row (count-up on scroll)
+         Toggle: CONFIG.sections.highlights
+         Edit:   CONFIG.highlights
+         ═══════════════════════════════ -->
+    <div id="highlights" class="highlights"></div>
+
+    <!-- ═══════════════════════════════
+         CLIENT LOGOS STRIP — scrolling marquee
+         Toggle: CONFIG.sections.logos
+         Edit:   CONFIG.logos
+         ═══════════════════════════════ -->
+    <div id="logos" class="logos"></div>
+
+    <!-- ═══════════════════════════════
+         PRICING TABLE (top) — appears early for quick conversion
+         Toggle: CONFIG.sections.pricingTop
+         Edit:   CONFIG.pricing
+         ═══════════════════════════════ -->
+    <section
+      id="pricing-top"
+      class="section section--surface"
+      aria-labelledby="pricing-top-title"
+    ></section>
+
+    <!-- ═══════════════════════════════
+         FEATURES — numbered card grid
+         Toggle: CONFIG.sections.features
+         Edit:   CONFIG.features
+         ═══════════════════════════════ -->
+    <section id="features" class="section" aria-labelledby="features-title"></section>
+
+    <!-- ═══════════════════════════════
+         USE CASES — tagged cards
+         Toggle: CONFIG.sections.useCases
+         Edit:   CONFIG.useCases
+         ═══════════════════════════════ -->
+    <section
+      id="use-cases"
+      class="section section--surface"
+      aria-labelledby="usecases-title"
+    ></section>
+
+    <!-- ═══════════════════════════════
+         TESTIMONIALS — social proof cards
+         Toggle: CONFIG.sections.testimonials
+         Edit:   CONFIG.testimonials
+         ═══════════════════════════════ -->
+    <section id="testimonials" class="section" aria-labelledby="testimonials-title"></section>
+
+    <!-- ═══════════════════════════════
+         PRICING TABLE (bottom) — repeated for long-scroll pages
+         Toggle: CONFIG.sections.pricingBot
+         Edit:   CONFIG.pricing
+         ═══════════════════════════════ -->
+    <section
+      id="pricing-bot"
+      class="section section--surface"
+      aria-label="Pricing"
+    ></section>
+
+    <!-- ═══════════════════════════════
+         FAQ — keyboard-accessible accordion
+         Toggle: CONFIG.sections.faq
+         Edit:   CONFIG.faq
+         ═══════════════════════════════ -->
+    <section id="faq" class="section" aria-labelledby="faq-title"></section>
+
+    <!-- ═══════════════════════════════
+         FINAL CTA + LEAD CAPTURE FORM
+         Edit CONFIG.cta.form.mode:
+           "redirect" | "mailto" | "webhook"
+         Edit: CONFIG.cta
+         ═══════════════════════════════ -->
+    <section
+      id="get-started"
+      class="cta-section"
+      aria-labelledby="cta-title"
+    ></section>
+
+  </main>
+
+  <!-- ═══════════════════════════════
+       FOOTER — brand, columns, socials, copyright
+       Edit: CONFIG.footer
+       ═══════════════════════════════ -->
+  <footer id="site-footer" class="footer" role="contentinfo"></footer>
+
+  <script src="./assets/main.js"></script>
+</body>
+</html>
